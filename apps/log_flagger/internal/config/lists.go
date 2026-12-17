@@ -18,6 +18,7 @@ var IPLIST_FLAGS = map[string][]string{
 	"src_net_crawler_google_special":    {"bot", "org_google"},
 	"src_net_crawler_google_user1":      {"bot", "bot_crawler", "crawler_user", "org_google"},
 	"src_net_crawler_google_user2":      {"bot", "bot_crawler", "crawler_user", "org_google"},
+	"src_net_crawler_google_user3":      {"bot", "bot_crawler", "crawler_user", "org_google"},
 	"src_net_crawler_microsoft_bing":    {"bot", "org_microsoft"},
 	"src_net_crawler_mistralai":         {"bot", "bot_crawler", "org_mistralai"},
 	"src_net_crawler_mon_betterstack":   {"bot", "bot_crawler", "org_betterstack"},

@@ -8,7 +8,7 @@
 "Googlebot","src_net_crawler_google_common & http_user_agent_crawler_google_search","bot|bot_crawler|crawler_search|crawler_verified|org_google"
 "Google Image","src_net_crawler_google_common & http_user_agent_crawler_google_image","bot|bot_crawler|crawler_search|crawler_verified|org_google"
 "Google Video","src_net_crawler_google_common & http_user_agent_crawler_google_video","bot|bot_crawler|crawler_search|crawler_verified|org_google"
-"Google User-Crawlers #TODO","(src_net_crawler_google_user1 | src_net_crawler_google_user2)","bot|bot_crawler|crawler_user|crawler_verified|org_google"
+"Google User-Crawlers #TODO","(src_net_crawler_google_user1 | src_net_crawler_google_user2 | src_net_crawler_google_user3)","bot|bot_crawler|crawler_user|crawler_verified|org_google"
 "Google ADs","src_net_crawler_google_special & (http_user_agent_crawler_google_ads1 | http_user_agent_crawler_google_ads2)","bot|bot_crawler|crawler_ads|crawler_verified|org_google"
 "Google Store","src_net_crawler_google_common & http_user_agent_crawler_google_store","bot|bot_crawler|crawler_ecommerce|crawler_verified|org_google"
 "Google Special-Crawlers","src_net_crawler_google_special & http_user_agent_crawler_google_fallback","bot|bot_crawler|crawler_verified|org_google"

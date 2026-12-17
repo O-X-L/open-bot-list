@@ -139,6 +139,10 @@ var FLAGGING_RULESET = [][][]string{
 		[]string{"src_net_crawler_google_user2"},
 		[]string{"bot_crawler", "crawler_user", "crawler_verified"},
 	},
+	{ // todo: user-agent matching
+		[]string{"src_net_crawler_google_user3"},
+		[]string{"bot_crawler", "crawler_user", "crawler_verified"},
+	},
 	{
 		[]string{"src_net_crawler_google_special", "http_user_agent_crawler_google_ads1"},
 		[]string{"bot_crawler", "crawler_ads", "crawler_verified"},
