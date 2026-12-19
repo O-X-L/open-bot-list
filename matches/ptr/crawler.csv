@@ -13,3 +13,4 @@
 "Sogou","ptr_crawler_sogou",".crawl.sogou.com",""
 "Observer","ptr_crawler_observer",".crawl.obsrvr.net","https://obsrvr.net/about"
 "Coc Coc","ptr_crawler_coccoc",".coccoc.com",""
+"Shodan","ptr_crawler_shodan",".shodan.io","https://help.shodan.io/the-basics/blocking-shodan"

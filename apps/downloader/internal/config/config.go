@@ -31,9 +31,11 @@ var IPListCategories = map[string]string{
 	"cdn":        "ip_net/cdn.csv",
 	"crawler":    "ip_net/crawler.csv",
 	"ecommerce":  "ip_net/ecommerce.csv",
+	"hosting":    "ip_net/hosting.csv",
 	"malicious":  "ip_net/malicious.csv",
 	"monitoring": "ip_net/monitoring.csv",
 	"proxy":      "ip_net/proxy.csv",
+	"scanner":    "ip_net/scanner.csv",
 	"vpn":        "ip_net/vpn.csv",
 }
 

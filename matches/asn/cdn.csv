@@ -1,2 +1,6 @@
 "asn","match_name","organization","comment"
 "13335","src_asn_cdn_cloudflare","Cloudflare",""
+"20940|16625|12222|21342|32787|34164","src_asn_cdn_akamai","Akamai","Akamai CDN (additional ASNs exist)"
+"54113","src_asn_cdn_fastly","Fastly",""
+"22822","src_asn_cdn_limelight","Limelight",""
+"16509","src_asn_cdn_cloudfront","Amazon CloudFront",""

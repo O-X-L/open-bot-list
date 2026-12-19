@@ -94,6 +94,183 @@ var FLAGGING_RULESET = [][][]string{
 		[]string{"src_net_crawler_google_common", "http_user_agent_crawler_google_aiuser2"},
 		[]string{"bot_crawler", "crawler_user", "crawler_ai_user", "crawler_verified"},
 	},
+	// ### AI - UA-only (no IP-verification available) ###
+	{ // todo: anthropic IP-verification
+		[]string{"http_user_agent_crawler_anthropic_claudebot"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_anthropic"},
+	},
+	{
+		[]string{"http_user_agent_crawler_anthropic_claudeuser"},
+		[]string{"bot_crawler", "crawler_ai_user", "org_anthropic"},
+	},
+	{
+		[]string{"http_user_agent_crawler_anthropic_claudesearch"},
+		[]string{"bot_crawler", "crawler_ai_user", "org_anthropic"},
+	},
+	{
+		[]string{"http_user_agent_crawler_anthropic_claudeagent"},
+		[]string{"bot_crawler", "crawler_ai_user", "org_anthropic"},
+	},
+	{
+		[]string{"http_user_agent_crawler_anthropic_claudecode"},
+		[]string{"bot_crawler", "crawler_ai_user", "org_anthropic"},
+	},
+	{
+		[]string{"http_user_agent_crawler_anthropic_anthropicai"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_anthropic"},
+	},
+	{
+		[]string{"http_user_agent_crawler_grok"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_xai"},
+	},
+	{
+		[]string{"http_user_agent_crawler_deepseek"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_deepseek"},
+	},
+	{
+		[]string{"http_user_agent_crawler_bytedance_bytespider"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_bytedance"},
+	},
+	{
+		[]string{"http_user_agent_crawler_bytedance_doubao"},
+		[]string{"bot_crawler", "crawler_ai_user", "org_bytedance"},
+	},
+	{
+		[]string{"http_user_agent_crawler_tiktok_spider"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_tiktok"},
+	},
+	{
+		[]string{"http_user_agent_crawler_baidu_ernie"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_baidu"},
+	},
+	{
+		[]string{"http_user_agent_crawler_baidu_yiyan"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_baidu"},
+	},
+	{
+		[]string{"http_user_agent_crawler_alibaba_qwen"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_alibaba"},
+	},
+	{
+		[]string{"http_user_agent_crawler_alibaba_tongyi"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_alibaba"},
+	},
+	{
+		[]string{"http_user_agent_crawler_huawei_pangu"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_huawei"},
+	},
+	{
+		[]string{"http_user_agent_crawler_moonshot_kimi"},
+		[]string{"bot_crawler", "crawler_ai_user", "org_moonshot"},
+	},
+	{
+		[]string{"http_user_agent_crawler_moonshot"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_moonshot"},
+	},
+	{
+		[]string{"http_user_agent_crawler_openai_ads"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_openai"},
+	},
+	{
+		[]string{"http_user_agent_crawler_meta_externalfetcher"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_meta"},
+	},
+	{
+		[]string{"http_user_agent_crawler_meta_webindexer"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_meta"},
+	},
+	{
+		[]string{"http_user_agent_crawler_meta_facebookbot"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_meta"},
+	},
+	{
+		[]string{"http_user_agent_crawler_microsoft_azureai"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_microsoft"},
+	},
+	{
+		[]string{"http_user_agent_crawler_amazon_search"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_amazon"},
+	},
+	{
+		[]string{"http_user_agent_crawler_amazon_buyforme"},
+		[]string{"bot_crawler", "crawler_ai_user", "org_amazon"},
+	},
+	{
+		[]string{"http_user_agent_crawler_amazon_kendra"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_amazon"},
+	},
+	{
+		[]string{"http_user_agent_crawler_mistral_index"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_mistral"},
+	},
+	{
+		[]string{"http_user_agent_crawler_mistral_training"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_mistral"},
+	},
+	{
+		[]string{"http_user_agent_crawler_cohere_training"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_cohere"},
+	},
+	{
+		[]string{"http_user_agent_crawler_google_other"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_google"},
+	},
+	{
+		[]string{"http_user_agent_crawler_google_agent"},
+		[]string{"bot_crawler", "crawler_ai_user", "org_google"},
+	},
+	{
+		[]string{"http_user_agent_crawler_google_gemininotebook"},
+		[]string{"bot_crawler", "crawler_ai_user", "org_google"},
+	},
+	{
+		[]string{"http_user_agent_crawler_google_notebooklm"},
+		[]string{"bot_crawler", "crawler_ai_user", "org_google"},
+	},
+	{
+		[]string{"http_user_agent_crawler_you"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_you"},
+	},
+	{
+		[]string{"http_user_agent_crawler_firecrawl"},
+		[]string{"bot_crawler", "crawler_ai_user", "org_firecrawl"},
+	},
+	{
+		[]string{"http_user_agent_crawler_tavily"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_tavily"},
+	},
+	{
+		[]string{"http_user_agent_crawler_phind"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_phind"},
+	},
+	{
+		[]string{"http_user_agent_crawler_iask"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_iask"},
+	},
+	{
+		[]string{"http_user_agent_crawler_ai2"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_ai2"},
+	},
+	{
+		[]string{"http_user_agent_crawler_laion"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_laion"},
+	},
+	{
+		[]string{"http_user_agent_crawler_cloudflare_autorag"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_cloudflare"},
+	},
+	{
+		[]string{"http_user_agent_crawler_chatglm"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_zhipu"},
+	},
+	{
+		[]string{"http_user_agent_crawler_tencent_hunyuan"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_tencent"},
+	},
+	{
+		[]string{"http_user_agent_crawler_kagi"},
+		[]string{"bot_crawler", "crawler_ai_data", "org_kagi"},
+	},
 	// ### CRAWLERS ###
 	{
 		[]string{"src_net_crawler_apple", "http_user_agent_crawler_applebot"},
@@ -206,6 +383,34 @@ var FLAGGING_RULESET = [][][]string{
 	{
 		[]string{"src_net_crawler_observer", "http_user_agent_crawler_observer"},
 		[]string{"bot_crawler", "crawler_verified"},
+	},
+	{ // todo: baidu IP-verification
+		[]string{"http_user_agent_crawler_baidu"},
+		[]string{"bot_crawler", "crawler_search", "org_baidu"},
+	},
+	{
+		[]string{"http_user_agent_crawler_twitter"},
+		[]string{"bot_crawler", "crawler_socialmedia", "org_twitter"},
+	},
+	{
+		[]string{"http_user_agent_crawler_naver"},
+		[]string{"bot_crawler", "crawler_search", "org_naver"},
+	},
+	{
+		[]string{"http_user_agent_crawler_naver_yeti"},
+		[]string{"bot_crawler", "crawler_search", "org_naver"},
+	},
+	{
+		[]string{"http_user_agent_crawler_360"},
+		[]string{"bot_crawler", "crawler_search", "org_360"},
+	},
+	{
+		[]string{"http_user_agent_crawler_telegram"},
+		[]string{"bot_crawler", "crawler_socialmedia", "org_telegram"},
+	},
+	{
+		[]string{"http_user_agent_crawler_mailru"},
+		[]string{"bot_crawler", "crawler_search", "org_mailru"},
 	},
 	// ### MONITORING ###
 	{

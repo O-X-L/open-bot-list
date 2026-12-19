@@ -99,6 +99,10 @@ func processListsGeneric(kind string, categoryConfig map[string]string, filePref
 						values, parseErr = parseListNdjson(targetPath, jsonPath)
 					case "regex-json":
 						values, parseErr = parseListRegexJson(targetPath, regexStr, jsonPath)
+					case "regex":
+						values, parseErr = parseListRegex(targetPath, regexStr)
+					case "regex-url-json":
+						values, parseErr = parseListRegexUrlJson(targetPath, regexStr, jsonPath)
 					default:
 						parseErr = fmt.Errorf("unsupported format: %s", format)
 					}

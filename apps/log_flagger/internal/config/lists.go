@@ -27,6 +27,8 @@ var IPLIST_FLAGS = map[string][]string{
 	"src_net_crawler_mon_solarwinds":    {"bot", "bot_crawler", "org_solarwinds"},
 	"src_net_crawler_mon_uptimerobot":   {"bot", "bot_crawler", "org_uptimerobot"},
 	"src_net_crawler_mon_statuscake":    {"bot", "bot_crawler", "org_trafficcake"},
+	"src_net_crawler_mon_datadog":       {"bot", "bot_crawler", "org_datadog"},
+	"src_net_crawler_mon_newrelic":      {"bot", "bot_crawler", "org_newrelic"},
 	"src_net_crawler_openai_aidata":     {"bot", "bot_crawler", "crawler_ai_data", "org_openai"},
 	"src_net_crawler_openai_search":     {"bot", "bot_crawler", "org_openai"},
 	"src_net_crawler_openai_user":       {"bot", "bot_crawler", "org_openai"},
@@ -37,8 +39,13 @@ var IPLIST_FLAGS = map[string][]string{
 	"src_net_crawler_mojeek":            {"bot", "bot_crawler", "org_mojeek"},
 	"src_net_crawler_observer":          {"bot", "bot_crawler", "org_observer"},
 	"src_net_crawler_telegram":          {"bot", "bot_crawler", "org_telegram"},
+	"src_net_crawler_yandex":            {"bot", "org_yandex"},
+	"src_net_hosting_aws":               {"src_hosting", "org_hosting_aws"},
+	"src_net_hosting_azure":             {"src_hosting", "org_hosting_azure"},
+	"src_net_hosting_gcp":               {"src_hosting", "org_hosting_gcp"},
 	"src_net_malicious_spamhaus_drop":   {"src_ip_malicious", "org_intel_spamhaus"},
 	"src_net_proxy_tor":                 {"src_ip_proxy", "org_proxy_tor"},
+	"src_net_scanner_censys":            {"src_scanner"},
 	"src_net_vpn_apple_privacyrelay":    {"src_ip_vpn", "org_vpn_apple"},
 }
 

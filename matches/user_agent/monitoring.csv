@@ -5,3 +5,5 @@
 "Solarwinds","http_user_agent_mon_solarwinds","solarwinds",""
 "Catchpoint","http_user_agent_mon_catchpoint","catchpoint",""
 "TrafficCake","http_user_agent_mon_statuscake","StatusCake",""
+"Datadog","http_user_agent_mon_datadog","Datadog/Synthetics","https://docs.datadoghq.com/synthetics/"
+"New Relic","http_user_agent_mon_newrelic","NewRelicPinger","https://docs.newrelic.com/docs/synthetics/synthetic-monitoring/using-monitors/monitor-results/"

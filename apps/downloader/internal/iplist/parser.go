@@ -14,6 +14,7 @@ import (
 	"github.com/theory/jsonpath"
 
 	"git.oxl.at/open-bot-list/downloader/internal/config"
+	"git.oxl.at/open-bot-list/downloader/internal/util"
 )
 
 // run json-query on the json-data and return it as list of strings (should always be in this format)
@@ -189,6 +190,54 @@ func parseListPlain(plainValue string) ([]string, error) {
 		}
 	}
 	return values, nil
+}
+
+// regex parser - extracts all regex matches from the file content as a flat list of values.
+func parseListRegex(filePath string, regexStr string) ([]string, error) {
+	data, err := os.ReadFile(filePath)
+	if err != nil {
+		return nil, err
+	}
+
+	re, err := regexp.Compile(regexStr)
+	if err != nil {
+		return nil, fmt.Errorf("failed to compile regex '%s': %w", regexStr, err)
+	}
+
+	return re.FindAllString(string(data), -1), nil
+}
+
+// regex-url-json parser - extracts a URL via regex from the downloaded page,
+// downloads the JSON at that URL, then parses it via the JSON-path.
+func parseListRegexUrlJson(filePath string, regexStr string, jsonPath string) ([]string, error) {
+	data, err := os.ReadFile(filePath)
+	if err != nil {
+		return nil, err
+	}
+
+	re, err := regexp.Compile(regexStr)
+	if err != nil {
+		return nil, fmt.Errorf("failed to compile regex '%s': %w", regexStr, err)
+	}
+
+	url := re.FindString(string(data))
+	if url == "" {
+		return nil, fmt.Errorf("regex did not match a URL")
+	}
+
+	tmp, err := os.CreateTemp("", "oxl-regex-url-json-*")
+	if err != nil {
+		return nil, err
+	}
+	tmpPath := tmp.Name()
+	tmp.Close()
+	defer os.Remove(tmpPath)
+
+	if err := util.DownloadFile(url, tmpPath); err != nil {
+		return nil, fmt.Errorf("failed to download '%s': %w", url, err)
+	}
+
+	return parseListJson(tmpPath, jsonPath)
 }
 
 // regex-json parser

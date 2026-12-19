@@ -91,6 +91,15 @@ As the mindset of Open-Source is at the core of our being - we want to transpare
 
 ----
 
+## Attribution
+
+Some user-agent matches (*scanners, script/downloader HTTP-clients, SEO/crawler tools*) were synced from the [nginx-ultimate-bad-bot-blocker](https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker) project.
+
+- Copyright (c) 2017 Mitchell Krog
+- License: [MIT](https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker/blob/master/LICENSE.md)
+
+---
+
 ## License
 
 The Open-Bot-List data-collection uses the [BSD 3-Clause license](https://opensource.org/license/bsd-3-clause) and has very little restrictions.
