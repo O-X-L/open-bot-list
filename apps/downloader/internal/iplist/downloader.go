@@ -2,6 +2,7 @@ package iplist
 
 import (
 	"fmt"
+	"os"
 	"path/filepath"
 	"strconv"
 	"strings"
@@ -82,6 +83,12 @@ func processListsGeneric(kind string, categoryConfig map[string]string, filePref
 					// Reconstruct the runtime file name used during download: <prefix>_<category>_<match_name>_<index>
 					targetFileBase := fmt.Sprintf("%s%s_%s_%d", filePrefix, category, matchName, i)
 					targetPath := filepath.Join(config.PATH_RUNTIME, targetFileBase)
+
+					if _, statErr := os.Stat(targetPath); statErr != nil {
+						fmt.Printf("   - WARNING: Skipping '%s' (file not downloaded): %v\n", targetFileBase, statErr)
+						hasError = true
+						continue
+					}
 
 					var values []string
 					var parseErr error
