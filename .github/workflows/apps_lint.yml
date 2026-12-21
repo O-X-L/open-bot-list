@@ -47,7 +47,9 @@ jobs:
       - name: Install dependencies
         run: |
           sudo apt install curl
-          curl -sSfL https://raw.githubusercontent.com/golangci/golangci-lint/HEAD/install.sh | sh -s -- -b $(go env GOPATH)/bin v2.6.0
+          curl -sSfL https://raw.githubusercontent.com/golangci/golangci-lint/HEAD/install.sh | sh -s -- -b $(go env GOPATH)/bin $GOLANGCI_VERSION
+        env:
+          GOLANGCI_VERSION: 'v2.16.0'
 
       - name: Verifying golangci-lint
         run: |
