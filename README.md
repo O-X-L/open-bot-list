@@ -1,11 +1,5 @@
 # Open Bot List
 
-<p align="center">
-    <a title="Support this Project (Donate, Support-Licenses)" href="https://superstes.at#donate">
-        <img src="https://files.oxl.at/img/badge-oss-support.svg" alt="Support Badge (Donate, Support-Licenses)"/>
-    </a>
-</p>
-
 [![Lint CSV Configs](https://github.com/O-X-L/open-bot-list/actions/workflows/csv_lint.yml/badge.svg)](https://github.com/O-X-L/open-bot-list/actions/workflows/csv_lint.yml)
 [![Lint Downloader](https://github.com/O-X-L/open-bot-list/actions/workflows/apps_lint.yml/badge.svg)](https://github.com/O-X-L/open-bot-list/actions/workflows/apps_lint.yml)
 [![Unit Test Downloader](https://github.com/O-X-L/open-bot-list/actions/workflows/apps_unit_test.yml/badge.svg)](https://github.com/O-X-L/open-bot-list/actions/workflows/apps_unit_test.yml)
