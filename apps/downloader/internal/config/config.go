@@ -13,7 +13,7 @@ const (
 	FILE_PREFIX_MATCH     = "match_"
 	FILE_PREFIX_IPLIST    = "iplist_"
 	FILE_PREFIX_ASNLIST   = "asnlist_"
-	VERSION               = 1.4
+	VERSION               = 1.5
 )
 
 var (
